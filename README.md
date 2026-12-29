@@ -24,6 +24,10 @@ USB-C port: one kind of plug for many devices.
 Microsoft's **Azure DevOps MCP server** uses that standard. It gives Copilot tools to read and change
 stories, test cases, pull requests, pipelines and wiki pages.
 
+The local server's tools come in nine groups, called **domains**: `core`, `work`, `work-items`, `search`,
+`test-plans`, `repositories`, `wiki`, `pipelines` and `advanced-security`. You can
+[load only the ones you need](docs/domains.md).
+
 | Part | Think of it as | What it does |
 |---|---|---|
 | **GitHub Copilot** | The chef | Understands your request, writes the text and picks the tool |
