@@ -49,24 +49,29 @@ Microsoft Entra sign-in. Personal accounts, such as Outlook.com, do not work.
 3. Open the folder in VS Code, and sign in when the browser opens.
 4. Ask Copilot: `List my Azure DevOps projects`.
 
-This first setup can only read. The [setup guide](docs/setup.md) explains each step, what is free, and what to do
-if something does not work.
+This first setup is meant to only read, but [I have not proven that yet](docs/safety.md#what-my-first-test-showed). The
+[setup guide](docs/setup.md) explains each step, what is free, and the
+[real problems I had](docs/setup.md#real-problems-and-fixes).
 
 ## What it solves, and what is proven
 
-The "Proof" column is about the **remote** server. Nothing has been tested on it yet.
+The "Proof" column is about the **remote** server. So far, only the connection is proven. The
+[test log](docs/test-log.md) shows what I ran, and when.
 
 | Area | Problem | What the remote server does | Proof |
 |---|---|---|---|
-| **Work items** | Writing stories and bugs in forms is slow | Creates, updates and links stories, bugs and tasks | **Untested.** Creating a story worked with the local server |
+| **Connection** | Copilot cannot see your projects | Signs you in and lists your projects | **Tested on 29 December 2026** |
+| **Work items** | Writing stories and bugs in forms is slow | Creates, updates and links stories, bugs and tasks | **Untested.** Stories were created on 29 December 2026, but not provably by the MCP server. It worked with the local server |
 | **Repos** | It is hard to see if a change does what the story asked for | Creates branches and pull requests, and reads the changes | **Untested.** Opening and checking a pull request worked with the local server. Creating a branch is not tested on either |
 | **Pipelines** (CI only) | A failed build has a long log | Starts a build of the shop and reads its log. Copilot explains the error | **Untested** |
 | **Test plans** | Stories have no test cases | Saves test cases and links them to the story | **Untested.** This worked with the local server |
 | **Wiki** | Release notes and guides get old | Reads, creates and updates wiki pages | **Untested** |
-| **Security** (basic practice) | An AI tool could change or show too much | Can be set to read-only, and cannot do more than your own rights allow | **Untested.** You can [run five free tests](docs/safety.md#security-tests-you-can-run) |
+| **Security** (basic practice) | An AI tool could change or show too much | Can be set to read-only, and cannot do more than your own rights allow | **Failed or inconclusive.** A story was created in read-only mode on 29 December 2026. [The cause is not confirmed](docs/safety.md#what-my-first-test-showed) |
 | **Security alerts** | It is hard to know which alert to fix first | Reads the alerts. It cannot fix them | **Design only.** It needs a paid product |
 
-- **Untested:** written from Microsoft's pages. I have not run it on the remote server.
+- **Tested:** I ran it on the remote server and saw the result.
+- **Untested:** written from Microsoft's pages. I have not proven it on the remote server.
+- **Failed or inconclusive:** I ran it and did not get the expected result. I am still looking for the reason.
 - **Design only:** I have not built it.
 - **Test Plans can cost money.** Test plans and suites need a paid license or a 30-day trial. If billing is set up,
   Microsoft starts to charge when the trial ends. [See the prices](docs/setup.md#what-is-free).
@@ -93,7 +98,7 @@ Each page has one request, one picture, the tools used, an example result and th
 | 8 | Security alerts | [Sort the security alerts](docs/scenarios/8-security-alerts.md) | `advsec` | No | Design only |
 
 **Local server only** means that the same kind of request worked with Microsoft's local server in my own demo
-project, but I have not tried it with the remote server. [More about the labels](docs/scenarios/README.md).
+project, but I have not proven it with the remote server. [More about the labels](docs/scenarios/README.md).
 
 **Want to see how I set up that demo project?** Read [how I built this locally](docs/local-build.md): the folders, the
 settings, each step from story to merge, and what went wrong.
@@ -102,7 +107,8 @@ settings, each step from story to merge, and what went wrong.
 
 ![A change must pass three gates: the read-only setting, your yes in VS Code, and your rights in Azure DevOps.](docs/images/safety.svg)
 
-- **Start in read-only mode.** Then nothing can change through this server.
+- **Start in read-only mode,** but do not trust it alone. It covers only this server's tools.
+- **Do not share a browser tab with Copilot** while you test. It can make changes on the web page instead.
 - **Ask for a draft first,** and read it before you say yes.
 - **Let a person approve and merge code.** Copilot can be wrong and still sound sure.
 - **Never put passwords or tokens** in your repository or in a prompt.
@@ -121,6 +127,7 @@ Read more: [stay safe](docs/safety.md)
 | See how I built the demo project on my computer | [How I built this locally](docs/local-build.md) |
 | Get ideas for my job | [Prompts for four roles](docs/roles.md) |
 | Avoid mistakes | [Stay safe](docs/safety.md) |
+| See what I really tested, and when | [Test log](docs/test-log.md) |
 | Run the server on my own computer | [Local or remote](docs/local-or-remote.md) and [its groups of tools](docs/domains.md) |
 | See what changed in 2026 | [What is new](docs/whats-new.md) |
 | See what is possible and what is not | [Roadmap](docs/roadmap.md) |
@@ -136,7 +143,8 @@ azure-devops-mcp-guide/
 ## Good to know
 
 - This is a personal project. It is not made or approved by Microsoft.
-- **I have not tested the remote settings yet.** They follow Microsoft's pages.
+- **On the remote server, I have proven only the sign-in and the list of projects.** The rest follows Microsoft's
+  pages. See the [test log](docs/test-log.md).
 - The shop, the names and the numbers in the examples are made up.
 - I do not claim any time saved, because I have not measured it.
 

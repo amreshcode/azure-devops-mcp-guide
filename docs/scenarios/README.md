@@ -19,7 +19,9 @@ every request in the same chat.
 **What "tested" means here:**
 
 - **Local server only:** the same kind of request worked with Microsoft's local server in my own demo project. I
-  have not tried it with the remote server.
+  have not proven it with the remote server.
+- **On the remote server,** I have proven only the sign-in and the list of projects, on 29 December 2026. See the
+  [test log](../test-log.md).
 - **Not yet:** written from Microsoft's list of tools. I have not run it.
 - **Design only:** it needs a paid product that I do not have.
 

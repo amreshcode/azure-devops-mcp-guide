@@ -5,7 +5,8 @@ settings file to a folder and sign in.
 
 ![Six steps: account, sign-in check, settings file, sign in, first question, and then allow changes.](images/setup-steps.svg)
 
-> I have not tested these remote settings yet. They follow Microsoft's pages, checked on 29 December 2026.
+> **Tested on 29 December 2026:** the sign-in and the first question worked with the remote server. Read-only mode is
+> [not proven](safety.md#what-my-first-test-showed). The rest follows Microsoft's pages. See the [test log](test-log.md).
 
 ## What you need
 
@@ -64,7 +65,14 @@ A subscription can cost money. Look at [what is free](#what-is-free) before you 
 |---|---|
 | `"type": "http"` | The server is on the internet, not on your computer |
 | `"url"` | Microsoft's server, plus the name of your account |
-| `"X-MCP-Readonly": "true"` | This server can only read. It cannot change anything |
+| `"X-MCP-Readonly": "true"` | Microsoft says that this server can then only read. [My test did not prove it](safety.md#what-my-first-test-showed) |
+
+**I tested with a different file.** I used `.vscode/mcp.json`, where the first word is `servers` and not `mcpServers`. The
+lines inside are the same. I have not tested `.mcp.json` with the remote server. VS Code stops reading the older file in
+February 2027, so [this table](local-or-remote.md#i-already-have-vscodemcpjson) shows how to move.
+
+**Keep your account name private.** Add the settings file to `.gitignore`, so that Git does not save it. This
+repository's `.gitignore` already lists both files.
 
 ## Step 4: Sign in
 
@@ -73,7 +81,8 @@ A subscription can cost money. Look at [what is free](#what-is-free) before you 
 3. Press `Ctrl+Shift+P`, run **Chat: Open Customizations** and select **MCP Servers**. You should see
    `azure-devops`.
 4. Read what VS Code asks before you trust the server.
-5. Sign in with your Microsoft Entra account when the browser opens.
+5. Send any message in Copilot Chat, such as `hello`. Without an open chat, the server may not start.
+6. Start the server, and sign in with your Microsoft Entra account when the browser opens.
 
 You do not need an access token. The remote server does not accept one.
 
@@ -160,8 +169,77 @@ still has the "Basic + Test Plans" access level.
 | No tools appear | The server is not connected, or there are too many tools | Reload the window. Choose fewer toolsets. The limit is 128 tools for all servers together |
 | "Missing required parameter" | Copilot does not know the project | Write the project name in your request |
 | Copilot does not save anything | The read-only line is still there | Use `remote.json` |
-| Changes happen in read-only mode | A second Azure DevOps server is running | Turn it off in the same list |
+| Changes happen in read-only mode | A second Azure DevOps server is running, or Copilot used a shared browser tab | Turn off the second server and stop sharing the tab. Then [check the tool names](test-log.md#next-repeat-security-test-1) |
 | Copilot shows old information | It uses an earlier answer | Add "Do not use earlier data" to your request |
+
+## Real problems and fixes
+
+I had these problems on 29 December 2026, on Windows. The table above comes mostly from Microsoft's pages. This part
+comes from my own setup.
+
+### The server does not start
+
+- **What I saw:** `Cannot start an MCP server before the session runtime has been created. Send a message first.`
+- **Why:** VS Code starts the server only when a Copilot chat is open.
+- **Fix:** open Copilot Chat, send any message, and then click **Start**.
+- **Where to find the log:** press `Ctrl+Shift+P`, run **MCP: List Servers**, choose the server, then **Show Output**.
+
+### The log shows 401
+
+- **Why:** you are not signed in yet. This is normal at the first start.
+- **Fix:** sign in when the browser opens. The log then shows `Streamable HTTP MCP connection established` and
+  `Server is running`.
+
+### The sign-in page offers the wrong account
+
+- **What I saw:** a message that the user account does not exist in the tenant. A tenant is a Microsoft Entra directory.
+- **Why:** the browser remembered an older account that is not in the right directory.
+- **Fix:** choose **Use another account**, or open a private browser window. Sign in with the Microsoft Entra account that
+  can open your Azure DevOps account.
+
+### A second server shows "Authentication Required"
+
+- **Why:** each server in the settings file needs its own sign-in.
+- **Fix:** click **Authentication Required** above that server, and sign in again.
+
+### Git asks for a password when you clone
+
+- **What I saw:** `invalid credential line`, and then a question for a user name and password.
+- **Why:** another program on the computer added its own code (a DLL) to each command and printed debug text. Git read that
+  text as part of the sign-in.
+- **Fix 1:** on GitHub, choose **Code > Download ZIP**. You do not need Git to test the server.
+- **Fix 2, the one I used:** clone without the sign-in helper:
+
+  ```text
+  git -c credential.helper= clone <the address of the repository>
+  ```
+
+  Use a fine-grained GitHub token as the password. Give it read-only access to this one repository and a short life.
+  **Delete the token after the clone.** Never paste a token into a chat, a file or a screenshot.
+
+### Commands fail when you create the settings file
+
+- **Why:** PowerShell and the older Command Prompt (cmd) use different rules. The VS Code terminal on Windows is
+  normally PowerShell. If the line starts with `PS`, it is PowerShell.
+- **Easiest fix:** do not use commands. In VS Code's file list, right-click, choose **New File**, and paste the text.
+
+**If you want to use PowerShell,** put the text between `@'` and `'@`. The closing `'@` must be at the very start of its
+line:
+
+```powershell
+New-Item -ItemType Directory -Force .vscode | Out-Null
+@'
+{
+  "servers": {
+    "ado-remote-readonly": {
+      "type": "http",
+      "url": "https://mcp.dev.azure.com/<your-account>",
+      "headers": { "X-MCP-Readonly": "true" }
+    }
+  }
+}
+'@ | Set-Content .vscode\mcp.json
+```
 
 **Next:** [the scenarios](scenarios/README.md)
 
