@@ -6,7 +6,7 @@ that is possible today.
 | Phase | Goal | Today | What is missing |
 |---|---|---|---|
 | **1. Work items** | Write stories, test cases and pull requests from plain English | ✅ Possible | A person must still check each draft |
-| **2. Pipelines** | Start builds and explain failures | 🟡 Partly | The server can start a run and read its logs. It has no tool to undo a bad release |
+| **2. Pipelines** | Start builds and explain failures | 🟡 Partly | The server can start a run, read its logs and add a pipeline. This guide covers only builds. The server has no tool to undo a bad release |
 | **3. Automatic tests** | Turn a story into a browser test with Playwright | 🔵 Idea | Copilot can write the test code, but nothing here connects it to the story yet |
 | **4. Sprint insight** | Find blocked work and prepare the retro | 🟡 Partly | The server gives the sprint data. Copilot has to work out the meaning, and it can be wrong |
 | **5. Many servers** | Connect Azure DevOps with GitHub, Jira or Slack | 🔵 Idea | MCP allows it, but each server adds sign-ins and risk |

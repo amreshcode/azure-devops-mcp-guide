@@ -45,6 +45,7 @@ This example is made up.
 - You need a pipeline that has already run.
 - Free: 1 build at a time and 1,800 minutes a month. You must connect an Azure subscription first.
 - In write mode, the server can also start a pipeline. If that pipeline releases your shop, this is a real release.
+- This guide covers builds only (CI). It does not release anything (CD). The server can also add a pipeline, but this guide does not use or test that.
 
 ## Also try
 

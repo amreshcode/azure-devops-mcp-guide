@@ -23,6 +23,8 @@ every request in the same chat.
 - **Not yet:** written from Microsoft's list of tools. I have not run it.
 - **Design only:** it needs a paid product that I do not have.
 
+The [table in the README](../../README.md#what-it-solves-and-what-is-proven) shows which problem each area solves.
+
 ## Before you start
 
 1. Finish the [setup](../setup.md).

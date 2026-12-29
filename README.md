@@ -52,6 +52,31 @@ work or school sign-in. Personal accounts, such as Outlook.com, do not work.
 This first setup can only read. The [setup guide](docs/setup.md) explains each step, what is free, and what to do
 if something does not work.
 
+## What it solves, and what is proven
+
+The "Proof" column is about the **remote** server. Nothing has been tested on it yet.
+
+| Area | Problem | What the remote server does | Proof |
+|---|---|---|---|
+| **Work items** | Writing stories and bugs in forms is slow | Creates, updates and links stories, bugs and tasks | **Untested.** Creating a story worked with the local server |
+| **Repos** | It is hard to see if a change does what the story asked for | Creates branches and pull requests, and reads the changes | **Untested.** Opening and checking a pull request worked with the local server. Creating a branch is not tested on either |
+| **Pipelines** (CI only) | A failed build has a long log | Starts a build of the shop and reads its log. Copilot explains the error | **Untested** |
+| **Test plans** | Stories have no test cases | Saves test cases and links them to the story | **Untested.** This worked with the local server |
+| **Wiki** | Release notes and guides get old | Reads, creates and updates wiki pages | **Untested** |
+| **Security** (basic practice) | An AI tool could change or show too much | Can be set to read-only, and cannot do more than your own rights allow | **Untested.** You can [run five free tests](docs/safety.md#security-tests-you-can-run) |
+| **Security alerts** | It is hard to know which alert to fix first | Reads the alerts. It cannot fix them | **Design only.** It needs a paid product |
+
+- **Untested:** written from Microsoft's pages. I have not run it on the remote server.
+- **Design only:** I have not built it.
+- **Test Plans can cost money.** Test plans and suites need a paid license or a 30-day trial. If billing is set up,
+  Microsoft starts to charge when the trial ends. [See the prices](docs/setup.md#what-is-free).
+
+**Not covered here:**
+
+- **Releasing the shop (CD).** Nothing in this guide is deployed, and there is no place set up to deploy to.
+- **Writing pipelines.** The server can add a pipeline, but this guide does not use or test that.
+- **Failed logins, passwords and account lockout.** Microsoft's sign-in service handles these, not the MCP server.
+
 ## Eight scenarios
 
 Each page has one request, one picture, the tools used, an example result and the limits.
@@ -80,7 +105,8 @@ settings, each step from story to merge, and what went wrong.
 - **Start in read-only mode.** Then nothing can change through this server.
 - **Ask for a draft first,** and read it before you say yes.
 - **Let a person approve and merge code.** Copilot can be wrong and still sound sure.
-- **Never put passwords or tokens** in your repository.
+- **Never put passwords or tokens** in your repository or in a prompt.
+- **Test it yourself** with [five free security tests](docs/safety.md#security-tests-you-can-run).
 
 Read more: [stay safe](docs/safety.md)
 
