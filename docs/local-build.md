@@ -8,8 +8,7 @@ lists what went wrong.
 - **When:** December 2026.
 - **Which server:** Microsoft's **local** server, not the remote one in the [setup guide](setup.md).
 - **What I built:** a very small online shop. It exists only so that there is something real to change.
-- **Where the files are:** in my working project,
-  [Azure DevOps AI Delivery Assistant](https://github.com/amreshcode/azure-devops-ai-delivery-assistant).
+- **Where the files are:** in a separate working project that is private. This page shows the parts you need.
 - **About the commands:** they show how to do each step. They are not a recording of every key I pressed.
 
 ## Part 1: Set up once
