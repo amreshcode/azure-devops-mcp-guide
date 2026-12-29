@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Setup in six steps</title><desc id="d">Step 1: Azure DevOps account. Step 2: check that it uses Microsoft Entra. Step 3: add the settings file. Step 4: sign in. Step 5: ask a read-only question. Step 6: allow changes when you are ready.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1000" height="400" rx="14" fill="#fff"/>
+<rect x="24" y="24" width="280" height="130" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="164.0" y="74" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">1. Account</text>
+<text x="164.0" y="100" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Azure DevOps account</text>
+<text x="164.0" y="122" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">and one project</text>
+<path d="M306 89L356 89" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="360" y="24" width="280" height="130" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500.0" y="74" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">2. Sign-in check</text>
+<text x="500.0" y="100" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Connected to</text>
+<text x="500.0" y="122" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Microsoft Entra?</text>
+<path d="M642 89L692 89" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="696" y="24" width="280" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="836.0" y="74" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">3. Settings file</text>
+<text x="836.0" y="100" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Copy .mcp.json</text>
+<text x="836.0" y="122" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">to your folder</text>
+<rect x="24" y="194" width="280" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="164.0" y="244" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">4. Sign in</text>
+<text x="164.0" y="270" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Browser opens</text>
+<text x="164.0" y="292" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">once</text>
+<path d="M306 259L356 259" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="360" y="194" width="280" height="130" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500.0" y="244" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">5. First question</text>
+<text x="500.0" y="270" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">"List my Azure</text>
+<text x="500.0" y="292" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">DevOps projects"</text>
+<path d="M642 259L692 259" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="696" y="194" width="280" height="130" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="836.0" y="244" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">6. Allow changes</text>
+<text x="836.0" y="270" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">Only when</text>
+<text x="836.0" y="292" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">you are ready</text>
+<path d="M836 156V174H164V190" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="500" y="366" font-size="17" fill="#57606a" font-weight="400" text-anchor="middle">Steps 1 and 2 are the slow part. Step 3 is one file.</text>
+</svg>

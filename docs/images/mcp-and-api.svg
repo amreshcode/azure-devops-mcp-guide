@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">MCP server and API</title><desc id="d">Top row, with an API only: a developer reads the manual, writes code, and the code calls the Azure DevOps API. Bottom row, with an MCP server: you ask in plain English, Copilot reads the tool list and picks a tool, and the MCP server calls the same Azure DevOps API for you.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1000" height="500" rx="14" fill="#fff"/>
+<text x="24" y="44" font-size="19" fill="#1f2328" font-weight="700" text-anchor="start">With the API only: a developer writes code</text>
+<rect x="24" y="62" width="216" height="120" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="132.0" y="118" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Developer</text>
+<text x="132.0" y="144" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Reads the manual</text>
+<rect x="360" y="62" width="280" height="120" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500.0" y="106" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Own program</text>
+<text x="500.0" y="132" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Someone writes it</text>
+<text x="500.0" y="154" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">and looks after it</text>
+<rect x="760" y="62" width="216" height="120" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="868.0" y="118" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Azure DevOps API</text>
+<text x="868.0" y="144" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">Does the work</text>
+<path d="M242 122L356 122" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M642 122L756 122" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M24 216H976" stroke="#d0d7de" stroke-width="2"/>
+<text x="24" y="256" font-size="19" fill="#1f2328" font-weight="700" text-anchor="start">With an MCP server: you ask in plain English</text>
+<rect x="24" y="274" width="208" height="120" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="128.0" y="330" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">You</text>
+<text x="128.0" y="356" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Ask in VS Code</text>
+<path d="M234 334L268 334" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="272" y="274" width="208" height="120" rx="10" fill="#1a237e" stroke="#1a237e" stroke-width="2"/>
+<text x="376.0" y="318" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">GitHub Copilot</text>
+<text x="376.0" y="344" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">Reads the tool list</text>
+<text x="376.0" y="366" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">and picks one</text>
+<path d="M482 334L516 334" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="520" y="274" width="208" height="120" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="624.0" y="330" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">MCP server</text>
+<text x="624.0" y="356" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Runs the tool</text>
+<path d="M730 334L764 334" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="768" y="274" width="208" height="120" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="872.0" y="330" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Azure DevOps API</text>
+<text x="872.0" y="356" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">Does the work</text>
+<rect x="24" y="424" width="952" height="50" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500" y="455" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">The API is still there. The MCP server uses it for you.</text>
+</svg>

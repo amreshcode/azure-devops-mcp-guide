@@ -1,28 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 330" width="1000" height="330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-<title id="t">The big picture</title><desc id="d">You ask in plain English. GitHub Copilot, the AI agent, decides what to do. The Azure DevOps MCP server has the tools and does it. Azure DevOps stores the work. The result comes back to your chat.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">One chat, many jobs</title><desc id="d">You type in VS Code. GitHub Copilot picks a tool. The Azure DevOps MCP server runs it. The server reaches eight areas: work items, repos and pull requests, pipelines, test plans, wiki, search, sprints and security alerts.</desc>
 <defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
-<rect width="1000" height="330" rx="14" fill="#fff"/>
-<rect x="24" y="60" width="196" height="130" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
-<text x="122" y="98" font-size="20" fill="#1f2328" font-weight="700" text-anchor="middle">You</text>
-<text x="122" y="132" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Ask in plain</text>
-<text x="122" y="154" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">English</text>
-<rect x="276" y="60" width="196" height="130" rx="10" fill="#1a237e" stroke="#1a237e" stroke-width="2"/>
-<text x="374" y="98" font-size="20" fill="#fff" font-weight="700" text-anchor="middle">GitHub Copilot</text>
-<text x="374" y="132" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">The AI agent.</text>
-<text x="374" y="154" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">Decides what to do</text>
-<rect x="528" y="60" width="196" height="130" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
-<text x="626" y="98" font-size="20" fill="#1f2328" font-weight="700" text-anchor="middle">MCP server</text>
-<text x="626" y="132" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">The connector.</text>
-<text x="626" y="154" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Has the tools</text>
-<rect x="780" y="60" width="196" height="130" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
-<text x="878" y="98" font-size="20" fill="#1f2328" font-weight="700" text-anchor="middle">Azure DevOps</text>
-<text x="878" y="132" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Stories, tests, code</text>
-<text x="878" y="154" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">and pipelines</text>
-<path d="M222 125L272 125" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
-<path d="M474 125L524 125" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
-<path d="M726 125L776 125" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
-<path d="M878 192V252H122V198" fill="none" stroke="#c2410c" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#o)"/>
-<rect x="330" y="232" width="340" height="40" rx="10" fill="#fff" stroke="#fff" stroke-width="0"/>
-<text x="500" y="258" font-size="17" fill="#c2410c" font-weight="600" text-anchor="middle">The result comes back to your chat</text>
-<text x="500" y="304" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">You check the draft before anything is saved, and you check the result.</text>
+<rect width="1000" height="560" rx="14" fill="#fff"/>
+<rect x="24" y="24" width="280" height="110" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="164.0" y="74" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">You, in VS Code</text>
+<text x="164.0" y="100" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Ask in plain English</text>
+<rect x="360" y="24" width="280" height="110" rx="10" fill="#1a237e" stroke="#1a237e" stroke-width="2"/>
+<text x="500.0" y="74" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">GitHub Copilot</text>
+<text x="500.0" y="100" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">Picks the right tool</text>
+<rect x="696" y="24" width="280" height="110" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="836.0" y="74" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">MCP server</text>
+<text x="836.0" y="100" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Runs the tool</text>
+<path d="M306 79L356 79" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M642 79L692 79" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M836 136V180" fill="none" stroke="#c2410c" stroke-width="2.5" marker-end="url(#o)"/>
+<text x="500" y="172" font-size="18" fill="#1f2328" font-weight="700" text-anchor="middle">One connection to Azure DevOps opens all of these</text>
+<rect x="24" y="184" width="952" height="296" rx="12" fill="none" stroke="#c2410c" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="48" y="206" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="155.0" y="260" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Work items</text>
+<text x="155.0" y="286" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Write a story</text>
+<rect x="278" y="206" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="385.0" y="260" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Repos</text>
+<text x="385.0" y="286" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Check a pull request</text>
+<rect x="508" y="206" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="615.0" y="260" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Pipelines</text>
+<text x="615.0" y="286" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Explain a failed build</text>
+<rect x="738" y="206" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="845.0" y="260" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Test plans</text>
+<text x="845.0" y="286" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Write test cases</text>
+<rect x="48" y="338" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="155.0" y="392" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Wiki</text>
+<text x="155.0" y="418" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Update a page</text>
+<rect x="278" y="338" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="385.0" y="392" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Search</text>
+<text x="385.0" y="418" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">Find a word anywhere</text>
+<rect x="508" y="338" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="615.0" y="392" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Sprints</text>
+<text x="615.0" y="418" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">See the workload</text>
+<rect x="738" y="338" width="214" height="118" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="845.0" y="392" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">Security</text>
+<text x="845.0" y="418" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">List the alerts</text>
+<text x="500" y="520" font-size="17" fill="#57606a" font-weight="400" text-anchor="middle">No app to build and no code to write. One small settings file makes the connection.</text>
 </svg>

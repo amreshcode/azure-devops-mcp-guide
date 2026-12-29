@@ -1,4 +1,17 @@
-# Sign-in and safety
+# Stay safe
+
+Copilot can create and change things for you. These three gates can stop a change:
+
+![A change must pass three gates: the read-only setting, your yes in VS Code, and your rights in Azure DevOps. If one gate stops it, nothing changes.](images/safety.svg)
+
+## Five simple rules
+
+1. **Start in read-only mode.** Allow changes only when you need them.
+2. **Ask for a draft first,** then say yes.
+3. **Read what VS Code asks.** Choose **Allow Once**, not "always allow".
+4. **A person approves and merges code.** The remote server has no direct merge tool, but it can vote and turn on
+   auto-complete. Auto-complete merges the code when all rules are met.
+5. **Practise in a demo project,** not in the real one.
 
 ## Browser sign-in or an access token?
 
@@ -16,20 +29,20 @@ Azure DevOps.
 | **Works with** | Both servers | The local server only |
 
 **Use browser sign-in when you can.** Microsoft recommends it too. If you must use a PAT, give it few rights, a
-short life and one organization only.
+short life and one Azure DevOps account only.
 
-> **Date to know:** a PAT that works in **all** your organizations stops working on 27 January 2027. A PAT for
-> one organization is not affected.
+> **Date to know:** a PAT that works in **all** your Azure DevOps accounts stops working on 27 January 2027. A PAT for
+> one account is not affected.
 
 ## What really protects you
 
 | Protection | How strong is it? |
 |---|---|
-| Your rights in Azure DevOps | **Strong.** Copilot cannot do more than your account can |
+| Your rights in Azure DevOps | **Strong.** Through this server, Copilot cannot do more than you can |
 | A rule that protects the `main` branch | **Strong.** Code gets in only through a pull request |
 | The remote server's read-only setting | **Strong for this server.** It does not limit Copilot's other tools |
-| VS Code asks before it runs a tool | **Good,** if you read the question and do not choose "always allow" |
-| Loading fewer domains | **Weak.** It helps Copilot focus. It is not a lock |
+| VS Code asks before it runs a tool | **Good,** if you read the question and allow one step at a time |
+| Loading fewer groups of tools | **Weak.** It helps Copilot focus. It is not a lock |
 | Asking Copilot to "show me a draft first" | **Weak.** It is a request, and Copilot can miss it |
 
 ## Text can try to trick the AI
@@ -45,7 +58,7 @@ called **prompt injection**.
 
 - Tokens or passwords
 - Customer or company data
-- Your organization's name, if the repository is public. In that case, add `.mcp.json` to `.gitignore`
+- The name of your Azure DevOps account, if the repository is public. In that case, add `.mcp.json` to `.gitignore`
 
 **Next:** [local or remote](local-or-remote.md)
 

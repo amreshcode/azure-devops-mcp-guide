@@ -2,7 +2,7 @@
   "mcpServers": {
     "azure-devops": {
       "type": "http",
-      "url": "https://mcp.dev.azure.com/your-organization",
+      "url": "https://mcp.dev.azure.com/your-account",
       "headers": {
         "X-MCP-Readonly": "true"
       }

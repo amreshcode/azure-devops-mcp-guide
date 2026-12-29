@@ -18,6 +18,6 @@ that is possible today.
 
 - [ ] Test the remote settings on a live project, and add screenshots
 - [ ] Measure the time for one story with and without Copilot, and publish the method
-- [ ] Add a pipeline that runs the tool count when Microsoft releases a new version
+- [ ] Run the scenarios marked "Not yet", and write down what really happened
 
 **Back to** [the start](../README.md)

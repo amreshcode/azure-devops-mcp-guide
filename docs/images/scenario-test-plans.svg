@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Write test cases</title><desc id="d">You ask for three test cases. Copilot writes them. You check them and say yes. The MCP server saves them and links them to the story.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1000" height="250" rx="14" fill="#fff"/>
+<rect x="24" y="24" width="208" height="136" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="128.0" y="76" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">You ask</text>
+<text x="128.0" y="102" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">for 3 test cases</text>
+<text x="128.0" y="124" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">for story 101</text>
+<path d="M234 92L268 92" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="272" y="24" width="208" height="136" rx="10" fill="#1a237e" stroke="#1a237e" stroke-width="2"/>
+<text x="376.0" y="76" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">Copilot</text>
+<text x="376.0" y="102" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">writes the steps</text>
+<text x="376.0" y="124" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">and the results</text>
+<path d="M482 92L516 92" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="520" y="24" width="208" height="136" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="624.0" y="88" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">You check</text>
+<text x="624.0" y="114" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">and say yes</text>
+<path d="M730 92L764 92" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="768" y="24" width="208" height="136" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="872.0" y="76" font-size="19" fill="#1f2328" font-weight="700" text-anchor="middle">MCP server</text>
+<text x="872.0" y="102" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">saves and links</text>
+<text x="872.0" y="124" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">the test cases</text>
+<rect x="24" y="184" width="952" height="46" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500" y="213" font-size="16" fill="#1f2328" font-weight="400" text-anchor="middle">Result: three test cases that show which story they check.</text>
+</svg>

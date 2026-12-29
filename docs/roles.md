@@ -1,6 +1,9 @@
 # Prompts for four roles
 
-Everyone uses the same server. What changes is what you ask, and which [settings file](../configs) fits you.
+Everyone uses the same server. What changes is what you ask, and which tools you load.
+
+- **Remote server:** choose your [toolsets](setup.md#choose-the-tools-you-want).
+- **Local server:** use the file named under your role.
 
 The numbers and names below are made up. Use your own.
 

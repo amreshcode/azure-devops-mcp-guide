@@ -1,4 +1,6 @@
-# Domains: load only the tools you need
+# Local server: load only the tools you need
+
+> This page is about the **local** server. For the remote one, see [the setup guide](setup.md#choose-the-tools-you-want).
 
 A domain is a group of tools in the local server. Copilot has to read the description of every tool you load.
 A shorter list gives it less to read and fewer tools to confuse.
@@ -25,7 +27,7 @@ Counted in version 2.11.1:
 Write `-d` in your settings file, then the domains you want. This example loads three:
 
 ```json
-"args": ["-y", "@azure-devops/mcp@2.11.1", "your-organization", "-d", "core", "work", "work-items"]
+"args": ["-y", "@azure-devops/mcp@2.11.1", "your-account", "-d", "core", "work", "work-items"]
 ```
 
 - **To add one,** put its name at the end of the list, such as `"search"`.
@@ -55,28 +57,15 @@ The tester's settings give Copilot **63% less text** to read than loading everyt
 - **Fewer tools does not mean much less text.** The number of tools fell by 51%, but the text fell by only 15%,
   because each tool now explains more. So choosing domains still helps.
 
-## Count them yourself
+## How I counted
 
-You need Node.js. You do not need an Azure DevOps account.
-
-```bash
-node tools/count-tools.mjs
-node tools/count-tools.mjs 2.8.0
-```
-
-The second line counts an older version. The [script](../tools/count-tools.mjs) starts the server and asks for
-its list of tools.
+I started each version of the local server and asked it for its list of tools. That list is part of MCP, so any
+MCP app can do the same. Microsoft also
+[publishes the list](https://github.com/microsoft/azure-devops-mcp/blob/v2.11.1/docs/TOOLSET.md).
 
 ## The remote server
 
-It uses the word "toolsets", with slightly different names: `repos`, `wit`, `pipelines`, `wiki`, `work`,
-`testplan` and `advsec`. You choose them with a header:
-
-```json
-"headers": { "X-MCP-Toolsets": "wit,testplan" }
-```
-
-I did not count the remote server's tools, because that needs a sign-in. Microsoft
-[lists them here](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops#available-tools).
+It calls these groups "toolsets" and uses other names. See [the setup guide](setup.md#choose-the-tools-you-want).
+I did not count its tools, because that needs a sign-in.
 
 **Next:** [what is new](whats-new.md)

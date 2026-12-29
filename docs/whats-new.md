@@ -9,7 +9,7 @@
 | The remote server is generally available | Start there. There is nothing to install |
 | The local server went from 90 to 44 tools | Older guides show tool names that no longer exist |
 | VS Code stops reading `.vscode/mcp.json` in February 2027 | Use `.mcp.json` for new projects |
-| Global access tokens stop on 27 January 2027 | Use browser sign-in, or a token for one organization |
+| Global access tokens stop on 27 January 2027 | Use browser sign-in, or a token for one account |
 
 ## Remote server and Azure DevOps
 
@@ -26,7 +26,7 @@
 | Version | Date | Main changes |
 |---|---|---|
 | [2.11.1](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.11.1) | 24 November 2026 | A safety check when it downloads pipeline files, and date fixes |
-| [2.11.0](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.11.0) | 22 October 2026 | Creates and updates files in a repository. Adds attachments to work items. Lists your pull requests in the whole organization |
+| [2.11.0](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.11.0) | 22 October 2026 | Creates and updates files in a repository. Adds attachments to work items. Lists your pull requests in the whole account |
 | [2.10.0](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.10.0) | 9 September 2026 | Can use the sign-in of your operating system. Reorders the backlog. Marks more outside text as untrusted |
 | [2.9.0](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.9.0) | 29 July 2026 | **Joins small tools into bigger ones,** to match the remote server |
 | [2.8.0](https://github.com/microsoft/azure-devops-mcp/releases/tag/v2.8.0) | 24 June 2026 | You can set a default project and team |
