@@ -39,6 +39,10 @@ This example is made up.
 
 ![Copilot created three test cases and linked them to the story](../images/03-test-cases.png)
 
+The story's **Links** tab shows all three under **Tested By**:
+
+![Three test cases under Tested By](../images/03-test-cases-links.png)
+
 ## Check before you trust it
 
 - **Does each criterion have a test?** Use the last column.

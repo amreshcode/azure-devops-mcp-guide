@@ -33,6 +33,16 @@ Show me the draft first. After I say yes, commit it to main, create the pipeline
 
 **My result:** green. This is a small check. It finds only syntax errors in one file.
 
+The pipeline file:
+
+![The pipeline file with one step, node --check shop.js](../images/06-pipeline-file.png)
+
+The tools that saved the file and created the pipeline:
+
+![Copilot lists the tools it used to create the pipeline](../images/06-pipeline-created.png)
+
+The first run:
+
 ![The green CI run](../images/06-ci-green.png)
 
 ## Part 2: Publish the shop (CD)
@@ -81,7 +91,8 @@ The command in the pipeline is `gitleaks dir --redact .`
   `main`.
 
 ![The green scan](../images/10-scan-green.png)
-<!-- ![The red scan](../images/11-scan-red.png) -->
+
+Part 4 shows how Copilot explains the red scan.
 
 ## Part 4: Explain a failed run
 

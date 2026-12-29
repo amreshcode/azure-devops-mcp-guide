@@ -94,7 +94,7 @@ List my Azure DevOps projects.
 
 If you see your projects, it works. Then try a [scenario](scenarios/README.md) that only reads.
 
-<!-- ![The server is running, and Copilot lists the project](images/01-connect.png) -->
+![Copilot found the project with the list projects tool](images/01-connect.png)
 
 ## Step 6: Allow changes, when you are ready
 

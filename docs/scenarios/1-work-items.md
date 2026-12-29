@@ -40,6 +40,10 @@ As a shopper, I want to save an item for later, so that I can find it again with
 
 ![Copilot created the story and named the tool](../images/02-work-item.png)
 
+This is the story that it saved:
+
+![The story with its description and three acceptance criteria](../images/02-work-item-page.png)
+
 ## Check before you trust it
 
 - **Did Copilot invent a rule?** It often adds one that sounds good.

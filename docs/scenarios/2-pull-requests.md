@@ -66,6 +66,10 @@ Show me the plan first, and wait for my yes.
 
 ![The draft pull request](../images/04-pr.png)
 
+The story's **Links** tab shows the pull request:
+
+![The pull request on the story's Links tab](../images/04-pr-link.png)
+
 ## Also try
 
 - `Which pull requests are waiting for my review?`
