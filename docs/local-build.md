@@ -1,7 +1,6 @@
 # How I built this locally
 
-This page shows how I built and ran the demo project on my own Windows computer, in the order I did it. It also
-lists what went wrong.
+This page shows how I built and ran the demo project on my own Windows computer, in the order I did it.
 
 ![Set up once: account, two folders, MCP server, skills and demo shop. Then repeat for each change: story, test cases, branch, edit, check, commit, push, pull request, review and merge.](images/local-build.svg)
 
@@ -134,20 +133,6 @@ git push -u origin feature/1-item-availability
 ```
 
 **Do not skip `git diff`.** It shows what really changed. The chat only shows what Copilot says it changed.
-
-## What went wrong, and what I learned
-
-| What happened | Why | Lesson |
-|---|---|---|
-| **There were two Azure DevOps servers.** An old one was called `azure-devops`, the same name I first used | It was left over from earlier work and could point to a different account | Give your server its own name, and turn the old one off |
-| **VS Code did not see my saved account name** | It read the settings before I saved them | Close every VS Code window. If that does not help, restart the computer, as I did |
-| **PowerShell said that running scripts is disabled** | Windows blocked `npx`, which starts the server | Run `Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned` |
-| **Copilot timed out or said "Failed to find api location"** | The account name was empty or wrong | Run `echo $env:ADO_ORG` first. It must print your account name |
-| **VS Code showed a strange branch and hundreds of changes** | My project was inside another folder that Git already tracked | Give each project its own folder. Do not commit until this is fixed |
-| **Copilot said "implemented", but no file had changed** | Copilot can report work that it did not do | Check `git diff` every time. This is now a rule in Copilot's instructions |
-| **Copilot worked in the wrong copy of the shop** | Both folders had a copy | Give the full folder path in your request |
-
-Most of the setup time went on small settings, not on the AI.
 
 ## What was tested
 
