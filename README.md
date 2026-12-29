@@ -70,6 +70,9 @@ Each page has one request, one picture, the tools used, an example result and th
 **Local server only** means that the same kind of request worked with Microsoft's local server in my own demo
 project, but I have not tried it with the remote server. [More about the labels](docs/scenarios/README.md).
 
+**Want to see how I set up that demo project?** Read [how I built this locally](docs/local-build.md): the folders, the
+settings, each step from story to merge, and what went wrong.
+
 ## Stay safe
 
 ![A change must pass three gates: the read-only setting, your yes in VS Code, and your rights in Azure DevOps.](docs/images/safety.svg)
@@ -89,6 +92,7 @@ Read more: [stay safe](docs/safety.md)
 | Connect VS Code | [Setup guide](docs/setup.md) |
 | Try it | [Eight scenarios](docs/scenarios/README.md) |
 | Follow one request from start to end | [The full example](docs/example.md) |
+| See how I built the demo project on my computer | [How I built this locally](docs/local-build.md) |
 | Get ideas for my job | [Prompts for four roles](docs/roles.md) |
 | Avoid mistakes | [Stay safe](docs/safety.md) |
 | Run the server on my own computer | [Local or remote](docs/local-or-remote.md) and [its groups of tools](docs/domains.md) |

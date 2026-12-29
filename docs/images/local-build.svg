@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" width="1000" height="550" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How I built the project on my computer</title><desc id="d">Set up once: account, two folders, MCP server, skills and demo shop. Then repeat for each change: story, test cases, branch, edit, check, commit, push, pull request, review and merge. Copilot did the story, test cases, edit, pull request and review. A person did the rest.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="550" rx="14" fill="#fff"/>
+<text x="24" y="42" font-size="19" fill="#1f2328" font-weight="700" text-anchor="start">Set up once</text>
+<rect x="24" y="58" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="112.0" y="92" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">Account</text>
+<text x="112.0" y="119" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Azure DevOps, with</text>
+<text x="112.0" y="140" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">an Agile project</text>
+<rect x="218" y="58" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="306.0" y="92" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">Two folders</text>
+<text x="306.0" y="119" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">One for the rules,</text>
+<text x="306.0" y="140" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">one for the code</text>
+<path d="M201 110.0H216" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="412" y="58" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500.0" y="92" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">MCP server</text>
+<text x="500.0" y="119" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Settings file,</text>
+<text x="500.0" y="140" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">then sign in</text>
+<path d="M395 110.0H410" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="606" y="58" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="694.0" y="92" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">Skills</text>
+<text x="694.0" y="119" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Stories, test cases</text>
+<text x="694.0" y="140" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">and code checks</text>
+<path d="M589 110.0H604" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="800" y="58" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="888.0" y="92" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">Demo shop</text>
+<text x="888.0" y="119" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Copy it to</text>
+<text x="888.0" y="140" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Azure Repos</text>
+<path d="M783 110.0H798" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<text x="24" y="216" font-size="19" fill="#1f2328" font-weight="700" text-anchor="start">Repeat for each change</text>
+<rect x="24" y="232" width="176" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="112.0" y="266" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">1. Story</text>
+<text x="112.0" y="293" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Draft first,</text>
+<text x="112.0" y="314" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">then my yes</text>
+<rect x="218" y="232" width="176" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="306.0" y="266" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">2. Test cases</text>
+<text x="306.0" y="293" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Linked to</text>
+<text x="306.0" y="314" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">the story</text>
+<path d="M201 284.0H216" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="412" y="232" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="500.0" y="266" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">3. Branch</text>
+<text x="500.0" y="293" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">A safe copy</text>
+<text x="500.0" y="314" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">of the code</text>
+<path d="M395 284.0H410" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="606" y="232" width="176" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="694.0" y="266" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">4. Edit</text>
+<text x="694.0" y="293" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Plan first,</text>
+<text x="694.0" y="314" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">then the change</text>
+<path d="M589 284.0H604" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="800" y="232" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="888.0" y="266" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">5. Check</text>
+<text x="888.0" y="293" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">git diff, then try</text>
+<text x="888.0" y="314" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">it in the browser</text>
+<path d="M783 284.0H798" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M888 337V356.0H112V373" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="24" y="376" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="112.0" y="410" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">6. Commit</text>
+<text x="112.0" y="437" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Save the change</text>
+<text x="112.0" y="458" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">with a message</text>
+<rect x="218" y="376" width="176" height="104" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="306.0" y="410" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">7. Push</text>
+<text x="306.0" y="437" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Send the branch</text>
+<text x="306.0" y="458" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">to Azure Repos</text>
+<path d="M201 428.0H216" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="412" y="376" width="176" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="500.0" y="410" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">8. Pull request</text>
+<text x="500.0" y="437" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Linked to</text>
+<text x="500.0" y="458" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">the story</text>
+<path d="M395 428.0H410" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="606" y="376" width="176" height="104" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="694.0" y="410" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">9. Review</text>
+<text x="694.0" y="437" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Compare the code</text>
+<text x="694.0" y="458" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">with the story</text>
+<path d="M589 428.0H604" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="800" y="376" width="176" height="104" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="888.0" y="410" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">10. Merge</text>
+<text x="888.0" y="437" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">Always a</text>
+<text x="888.0" y="458" font-size="15" fill="#57606a" font-weight="400" text-anchor="middle">person's click</text>
+<path d="M783 428.0H798" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="250" y="506" width="20" height="20" rx="4" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="280" y="522" font-size="16" fill="#57606a" font-weight="400" text-anchor="start">I did this by hand</text>
+<rect x="500" y="506" width="20" height="20" rx="4" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+<text x="530" y="522" font-size="16" fill="#57606a" font-weight="400" text-anchor="start">Copilot did this, I checked it</text>
+</svg>
