@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">Who does what</title><desc id="d">You ask for a story with three test cases. Copilot reads the request, writes the text and shows a draft. After you say yes, the MCP server creates the story, then three test cases linked to it, and returns their numbers.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="1000" height="520" rx="14" fill="#fff"/>
+<rect x="24" y="24" width="952" height="58" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="44" y="59" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">You ask:</text>
+<text x="122" y="59" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">“Create a story to add items to the cart, with 3 test cases, and link them. Draft first.”</text>
+<rect x="24" y="112" width="380" height="290" rx="10" fill="#fff" stroke="#1a237e" stroke-width="2"/>
+<path d="M24 172V122a10 10 0 0 1 10-10H394a10 10 0 0 1 10 10V172z" fill="#1a237e"/>
+<text x="44" y="149" font-size="20" fill="#fff" font-weight="700" text-anchor="start">GitHub Copilot</text>
+<text x="384" y="149" font-size="16" fill="#fff" font-weight="400" text-anchor="end">Thinks and writes</text>
+<circle cx="60" cy="206" r="15" fill="#f6f8fa" stroke="#1a237e" stroke-width="1.5"/>
+<text x="60" y="212" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">1</text>
+<text x="90" y="212" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Reads the request</text>
+<circle cx="60" cy="256" r="15" fill="#f6f8fa" stroke="#1a237e" stroke-width="1.5"/>
+<text x="60" y="262" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">2</text>
+<text x="90" y="262" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Writes the story</text>
+<circle cx="60" cy="306" r="15" fill="#f6f8fa" stroke="#1a237e" stroke-width="1.5"/>
+<text x="60" y="312" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">3</text>
+<text x="90" y="312" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Writes 3 test cases</text>
+<circle cx="60" cy="356" r="15" fill="#f6f8fa" stroke="#1a237e" stroke-width="1.5"/>
+<text x="60" y="362" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">4</text>
+<text x="90" y="362" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Shows you the draft</text>
+<rect x="596" y="112" width="380" height="290" rx="10" fill="#fff" stroke="#c2410c" stroke-width="2"/>
+<path d="M596 172V122a10 10 0 0 1 10-10H966a10 10 0 0 1 10 10V172z" fill="#c2410c"/>
+<text x="616" y="149" font-size="20" fill="#fff" font-weight="700" text-anchor="start">MCP server</text>
+<text x="956" y="149" font-size="16" fill="#fff" font-weight="400" text-anchor="end">Acts in Azure DevOps</text>
+<circle cx="632" cy="206" r="15" fill="#f6f8fa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="632" y="212" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">1</text>
+<text x="662" y="212" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Creates the story</text>
+<circle cx="632" cy="256" r="15" fill="#f6f8fa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="632" y="262" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">2</text>
+<text x="662" y="262" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Creates 3 test cases</text>
+<circle cx="632" cy="306" r="15" fill="#f6f8fa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="632" y="312" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">3</text>
+<text x="662" y="312" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Links each one to the story</text>
+<circle cx="632" cy="356" r="15" fill="#f6f8fa" stroke="#c2410c" stroke-width="1.5"/>
+<text x="632" y="362" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">4</text>
+<text x="662" y="362" font-size="18" fill="#1f2328" font-weight="400" text-anchor="start">Returns the numbers</text>
+<rect x="436" y="222" width="128" height="74" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="500" y="253" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">You check</text>
+<text x="500" y="277" font-size="17" fill="#1f2328" font-weight="700" text-anchor="middle">and say yes</text>
+<path d="M406 259L432 259" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M566 259L592 259" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<path d="M786 404L786 428" fill="none" stroke="#57606a" stroke-width="2.5" marker-end="url(#g)"/>
+<rect x="24" y="432" width="952" height="64" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="1.5"/>
+<text x="44" y="470" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">In Azure DevOps:</text>
+<text x="192" y="470" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">1 user story and 3 test cases, linked</text>
+</svg>

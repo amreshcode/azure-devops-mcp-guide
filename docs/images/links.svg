@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-labelledby="t d" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title id="t">How the items are linked</title><desc id="d">One user story, Add an item to the shopping cart, is linked to three test cases: normal use, something is wrong, and at the limit. The story side of the link is Tested By. The test case side is Tests.</desc>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker></defs>
+<rect width="860" height="330" rx="14" fill="#fff"/>
+<rect x="24" y="110" width="270" height="100" rx="10" fill="#1a237e" stroke="#1a237e" stroke-width="1.5"/>
+<text x="159" y="150" font-size="16" fill="#e0e4ff" font-weight="400" text-anchor="middle">User story</text>
+<text x="159" y="178" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">Add an item to the cart</text>
+<rect x="566" y="44" width="270" height="60" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="586" y="81" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">TC1</text>
+<text x="634" y="81" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">Normal use</text>
+<path d="M296 160H400V74H562" fill="none" stroke="#57606a" stroke-width="2"/>
+<rect x="566" y="130" width="270" height="60" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="586" y="167" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">TC2</text>
+<text x="634" y="167" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">Something is wrong</text>
+<path d="M296 160H400V160H562" fill="none" stroke="#57606a" stroke-width="2"/>
+<rect x="566" y="216" width="270" height="60" rx="10" fill="#fff7ed" stroke="#c2410c" stroke-width="1.5"/>
+<text x="586" y="253" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">TC3</text>
+<text x="634" y="253" font-size="17" fill="#1f2328" font-weight="400" text-anchor="start">At the limit</text>
+<path d="M296 160H400V246H562" fill="none" stroke="#57606a" stroke-width="2"/>
+<rect x="306" y="126" width="92" height="24" rx="10" fill="#fff" stroke="#fff" stroke-width="0"/>
+<text x="348" y="148" font-size="16" fill="#57606a" font-weight="600" text-anchor="middle">Tested By</text>
+<text x="480" y="66" font-size="16" fill="#57606a" font-weight="600" text-anchor="middle">Tests</text>
+<text x="480" y="152" font-size="16" fill="#57606a" font-weight="600" text-anchor="middle">Tests</text>
+<text x="480" y="238" font-size="16" fill="#57606a" font-weight="600" text-anchor="middle">Tests</text>
+<text x="430" y="308" font-size="16" fill="#57606a" font-weight="400" text-anchor="middle">One link with two names. Each side sees its own name.</text>
+</svg>

@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "azure-devops": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "@azure-devops/mcp@2.11.1",
+        "your-organization",
+        "-d",
+        "core",
+        "work-items",
+        "repositories",
+        "pipelines"
+      ]
+    }
+  }
+}
