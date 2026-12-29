@@ -41,8 +41,8 @@ Read more: [what an MCP server is](docs/mcp-and-api.md)
 
 ![Six steps: account, sign-in check, settings file, sign in, first question, and then allow changes.](docs/images/setup-steps.svg)
 
-You need [VS Code](https://code.visualstudio.com/) with GitHub Copilot, and an Azure DevOps account that uses a
-work or school sign-in. Personal accounts, such as Outlook.com, do not work.
+You need [VS Code](https://code.visualstudio.com/) with GitHub Copilot, and an Azure DevOps account that uses
+Microsoft Entra sign-in. Personal accounts, such as Outlook.com, do not work.
 
 1. Copy [`configs/remote-read-only.json`](configs/remote-read-only.json) to the main folder of your project.
 2. Rename it to `.mcp.json`, and replace `your-account` with the name after `dev.azure.com/` in your browser.

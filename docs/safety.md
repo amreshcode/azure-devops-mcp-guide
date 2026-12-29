@@ -22,10 +22,10 @@ Azure DevOps.
 
 | | Browser sign-in | PAT |
 |---|---|---|
-| **Setup** | Sign in with your work or school account | Create a token, then save it on your computer |
+| **Setup** | Sign in with your Microsoft Entra account | Create a token, then save it on your computer |
 | **How long it lasts** | Access lasts about 1 hour, then renews | Until the end date you chose, often weeks or months |
 | **If someone steals it** | It stops working soon | It works until it ends or you delete it |
-| **MFA** (a second check, such as your phone) | Used, if your company requires it | Not asked for when the token is used |
+| **MFA** (a second check, such as your phone) | Used, if your sign-in settings require it | Not asked for when the token is used |
 | **Works with** | Both servers | The local server only |
 
 **Use browser sign-in when you can.** Microsoft recommends it too. If you must use a PAT, give it few rights, a
@@ -56,7 +56,7 @@ Before you start, turn off any other Azure DevOps server in VS Code. It could ma
 |---:|---|---|---|
 | 1 | **Read-only mode blocks changes** | Use [`remote-read-only.json`](../configs/remote-read-only.json). Ask: `Create a user story called "Security test" in the online-shop project` | Copilot cannot save it. There is no new story on the board |
 | 2 | **Nothing is saved without your yes** | Use [`remote.json`](../configs/remote.json). Ask for the same story. When VS Code asks to run the tool, say no | There is no new story on the board |
-| 3 | **Sign-in uses your Microsoft work or school account** | Open `.mcp.json`. Then run **Accounts: Sign Out** in VS Code, reload the window, and ask: `List my Azure DevOps projects` | The file has no password or token. VS Code asks you to sign in before you see any projects |
+| 3 | **Sign-in uses your Microsoft Entra account** | Open `.mcp.json`. Then run **Accounts: Sign Out** in VS Code, reload the window, and ask: `List my Azure DevOps projects` | The file has no password or token. VS Code asks you to sign in before you see any projects |
 | 4 | **A person without permission is denied** | Use `remote.json`. Sign in as a second test user who is only in the **Readers** group. Ask for the same story, and say yes | Azure DevOps refuses. There is no new story on the board |
 | 5 | **There are no secrets in the repository** | Search all files for `password`, `token`, `secret` and `key`. Also read your saved prompts | You find only normal text, never a real value |
 
@@ -90,7 +90,7 @@ called **prompt injection**.
 ## Never put these in your repository
 
 - Tokens or passwords. Do not type them in a prompt either
-- Customer or company data
+- Customer data or other private data
 - The name of your Azure DevOps account, if the repository is public. In that case, add `.mcp.json` to `.gitignore`
 
 **Next:** [local or remote](local-or-remote.md)

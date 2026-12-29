@@ -20,8 +20,8 @@ The setup guide lists [which AI apps can connect](setup.md#which-ai-apps-can-con
 ## A common mistake: "local means my data stays here"
 
 It does not. With both servers, what you ask and what the tools return go to the AI service behind Copilot.
-The local server only changes **where the connector runs**. Check your company's rules before you use
-company data.
+The local server only changes **where the connector runs**. Check the data rules that apply to you before you
+use private data.
 
 ## Set up the local server
 

@@ -14,7 +14,7 @@ settings file to a folder and sign in.
 | [VS Code](https://code.visualstudio.com/) | Free |
 | GitHub Copilot | The free plan is limited, and GitHub does not say clearly if it includes MCP. [Compare the plans](https://docs.github.com/en/copilot/get-started/plans) |
 | An Azure DevOps account and one project | To make a **new** account, you need an active Azure subscription |
-| A work or school sign-in | The account must be connected to **Microsoft Entra**, Microsoft's sign-in service. A personal account, such as Outlook.com, does not work |
+| A **Microsoft Entra** sign-in | The Azure DevOps account must be connected to Microsoft Entra, Microsoft's sign-in service. A personal account, such as Outlook.com, does not work |
 
 ## Step 1: Azure DevOps account
 
@@ -73,7 +73,7 @@ A subscription can cost money. Look at [what is free](#what-is-free) before you 
 3. Press `Ctrl+Shift+P`, run **Chat: Open Customizations** and select **MCP Servers**. You should see
    `azure-devops`.
 4. Read what VS Code asks before you trust the server.
-5. Sign in with your work or school account when the browser opens.
+5. Sign in with your Microsoft Entra account when the browser opens.
 
 You do not need an access token. The remote server does not accept one.
 
@@ -154,7 +154,7 @@ still has the "Basic + Test Plans" access level.
 | "Server not found" | The address is wrong | Use only the account name after `mcp.dev.azure.com/`, and `"type": "http"` |
 | Connection refused, or it takes too long | A firewall, proxy or VPN blocks it | Try without the VPN, or ask IT to allow `mcp.dev.azure.com` |
 | No sign-in page opens | An old sign-in is stuck, or it is a personal account | Run **Accounts: Sign Out**, then **Developer: Reload Window** |
-| `AADSTS65001` or "Need admin approval" | Your company or school must allow the app | Ask its IT team |
+| `AADSTS65001` or "Need admin approval" | An administrator must allow the app | Ask the person who manages your Microsoft Entra directory |
 | `AADSTS50076` | A second sign-in check is needed | Finish the check on your phone |
 | Sign-in works, but you see no data | You have no rights in that project | Ask to be added to the project |
 | No tools appear | The server is not connected, or there are too many tools | Reload the window. Choose fewer toolsets. The limit is 128 tools for all servers together |
