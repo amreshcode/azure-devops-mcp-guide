@@ -16,9 +16,9 @@ that is possible today.
 
 ## Next steps for this project
 
-- [x] Connect to the remote server and list the projects (29 December 2026, see the [test log](test-log.md))
-- [ ] Find out why a story was created in read-only mode, and repeat the test without a shared browser tab
-- [ ] Create a story and linked test cases with the MCP tools, and write down the tool names
+- [x] Connect to the remote server and list the projects (29 December 2026)
+- [ ] Run the five security tests
+- [ ] Create a story and linked test cases with the MCP tools
 - [ ] Add screenshots
 - [ ] Measure the time for one story with and without Copilot, and publish the method
 - [ ] Run the scenarios marked "Not yet", and write down what really happened

@@ -160,7 +160,7 @@ Most of the setup time went on small settings, not on the AI.
 | A second change (block checkout for out-of-stock items) | 🟡 Merged, but Copilot did not review it first |
 | Test results saved in Azure DevOps | ❌ No. I checked by hand in the browser |
 | A Mac, or an access token | ❌ No |
-| The remote server | Not part of this page. See the [test log](test-log.md) |
+| The remote server | Not part of this page. See the [setup guide](setup.md) |
 | Pipelines and putting the shop online | ❌ No |
 
 I played all the roles myself, so nobody else reviewed the code.

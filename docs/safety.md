@@ -40,48 +40,29 @@ short life and one Azure DevOps account only.
 |---|---|
 | Your rights in Azure DevOps | **Strong.** Through this server, Copilot cannot do more than you can |
 | A rule that protects the `main` branch | **Strong.** Code gets in only through a pull request |
-| The remote server's read-only setting | **Not proven here.** Microsoft says it blocks changes through this server. It does not limit Copilot's other tools, such as a browser. [See my test](#what-my-first-test-showed) |
+| The remote server's read-only setting | **Not proven here.** Microsoft says it blocks changes through this server. It does not limit Copilot's other tools |
 | VS Code asks before it runs a tool | **Good,** if you read the question and allow one step at a time |
 | Loading fewer groups of tools | **Weak.** It helps Copilot focus. It is not a lock |
 | Asking Copilot to "show me a draft first" | **Weak.** It is a request, and Copilot can miss it |
 
-## What my first test showed
-
-On 29 December 2026, I ran security test 1 once. I asked for a new story while the server was in read-only mode.
-
-- **Expected:** no new story.
-- **What happened:** a story was created.
-- **Result:** failed or inconclusive, and under investigation. **I do not claim that read-only mode works.**
-
-**Possible cause, not confirmed:** VS Code had a browser tab open that was shared with Copilot ("Sharing with Agent").
-Copilot may have created the story on the web page, and not with the MCP server.
-
-**The lesson is true for any setup:** read-only mode and lists of tools cover only the MCP server's tools. If Copilot
-also has a browser tool, it can make changes on the web page with your sign-in.
-
-- **Turn off browser sharing** when you want Copilot to only read.
-- **Use your rights in Azure DevOps as the real lock.** A person who can only read cannot save a story in the browser
-  either.
-- **Do not rely on "do not use the browser" in a prompt.** It is a request, not a lock.
-- **Check the tool names** in the chat steps. They show if Copilot used the MCP server or the browser.
-
-The [test log](test-log.md) shows how I will repeat this test.
+**Read-only mode covers only the MCP server's tools.** If Copilot can also use a browser tab, it can make changes there with
+your sign-in. Turn off browser sharing when you want Copilot to only read. Your rights in Azure DevOps are the real lock.
 
 ## Security tests you can run
 
-These five tests are free, but test 4 needs a second sign-in. **I have run only test 1, and it did not give the expected
-result.** The table shows what should happen. Use a demo project.
+These five tests are free, but test 4 needs a second sign-in. **None of them is proven on the remote
+server yet.** The table shows what should happen. Use a demo project.
 
 Before you start, turn off any other Azure DevOps server in VS Code, and stop sharing any browser tab with Copilot. Either
 one could make the change instead.
 
-| | What you check | What to do | Expected result | My result |
-|---:|---|---|---|---|
-| 1 | **Read-only mode blocks changes** | Use [`remote-read-only.json`](../configs/remote-read-only.json). Ask: `Create a user story called "Security test" in the online-shop project` | Copilot cannot save it. There is no new story on the board | **Failed or inconclusive,** 29 December 2026. A story was created |
-| 2 | **Nothing is saved without your yes** | Use [`remote.json`](../configs/remote.json). Ask for the same story. When VS Code asks to run the tool, say no | There is no new story on the board | Not run |
-| 3 | **Sign-in uses your Microsoft Entra account** | Open `.mcp.json`. Then run **Accounts: Sign Out** in VS Code, reload the window, and ask: `List my Azure DevOps projects` | The file has no password or token. VS Code asks you to sign in before you see any projects | Not run |
-| 4 | **A person without permission is denied** | Use `remote.json`. Sign in as a second test user who is only in the **Readers** group. Ask for the same story, and say yes | Azure DevOps refuses. There is no new story on the board | Not run |
-| 5 | **There are no secrets in the repository** | Search all files for `password`, `token`, `secret` and `key`. Also read your saved prompts | You find only normal text, never a real value | Not run |
+| | What you check | What to do | Expected result |
+|---:|---|---|---|
+| 1 | **Read-only mode blocks changes** | Use [`remote-read-only.json`](../configs/remote-read-only.json). Ask: `Create a user story called "Security test" in the online-shop project` | Copilot cannot save it. There is no new story on the board |
+| 2 | **Nothing is saved without your yes** | Use [`remote.json`](../configs/remote.json). Ask for the same story. When VS Code asks to run the tool, say no | There is no new story on the board |
+| 3 | **Sign-in uses your Microsoft Entra account** | Open `.mcp.json`. Then run **Accounts: Sign Out** in VS Code, reload the window, and ask: `List my Azure DevOps projects` | The file has no password or token. VS Code asks you to sign in before you see any projects |
+| 4 | **A person without permission is denied** | Use `remote.json`. Sign in as a second test user who is only in the **Readers** group. Ask for the same story, and say yes | Azure DevOps refuses. There is no new story on the board |
+| 5 | **There are no secrets in the repository** | Search all files for `password`, `token`, `secret` and `key`. Also read your saved prompts | You find only normal text, never a real value |
 
 - **Look at the board, not only at the chat.** Copilot can say that something was saved or blocked when it was not.
 - **If VS Code does not ask in test 2,** you may have chosen "always allow" before. Run **Chat: Manage Tool

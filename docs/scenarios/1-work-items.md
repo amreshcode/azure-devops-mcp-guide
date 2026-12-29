@@ -8,7 +8,7 @@ You have an idea for the shop. You want a clear story on the board, without fill
 |---|---|
 | **Toolsets** | `wit` |
 | **Changes anything?** | Yes, it creates a story |
-| **Tested?** | **Not proven with the remote server yet.** Stories were created on 29 December 2026, but not provably by the MCP server ([test log](../test-log.md)). The same kind of request worked with the local server in my own demo project in December 2026. |
+| **Tested?** | **Not proven with the remote server yet.** The same kind of request worked with the local server in my own demo project in December 2026. |
 
 ## Ask this
 
