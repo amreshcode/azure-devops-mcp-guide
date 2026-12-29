@@ -20,7 +20,7 @@ Unknown action 'create' for wit_work_item. Valid actions: get, get_batch, list_c
 
 Its pipeline tool also offered only actions that read runs, not one that starts a run.
 
-<!-- ![The read-only server has no action to create a story](images/12-readonly-refusal.png) -->
+![The read-only server has no action to create a story](images/12-readonly-refusal.png)
 
 **Read-only mode is your own choice.** Each person sets it in their own settings file, and can remove it. I found no setting
 on [Microsoft's page](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops) that

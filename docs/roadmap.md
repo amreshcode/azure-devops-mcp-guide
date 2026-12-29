@@ -21,7 +21,7 @@ that is possible today.
 - [x] Build, scan and publish the demo shop (29 December 2026)
 - [x] Test read-only mode (29 December 2026)
 - [ ] Run security tests 2 to 5
-- [ ] Add screenshots
+- [x] Add screenshots of the main tests
 - [ ] Measure the time for one story with and without Copilot, and publish the method
 - [ ] Run the scenarios marked "Not yet", and write down what really happened
 

@@ -64,7 +64,7 @@ Show me the plan first, and wait for my yes.
 | 2 | Saves the change | `repo_file_write` |
 | 3 | Opens the draft pull request and links the story | `repo_pull_request_write` |
 
-<!-- ![The draft pull request](../images/04-pr.png) -->
+![The draft pull request](../images/04-pr.png)
 
 ## Also try
 

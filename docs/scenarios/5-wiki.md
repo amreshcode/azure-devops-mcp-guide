@@ -36,7 +36,11 @@ This example is made up.
 > - Shoppers can save an item for later.
 > - The cart shows which items are out of stock.
 
-<!-- ![The new wiki page](../images/05-wiki.png) -->
+![Copilot saved the page after a yes](../images/05-wiki.png)
+
+This is the page that it saved:
+
+![The page about the out of stock label](../images/05-wiki-page.png)
 
 ## Check before you trust it
 

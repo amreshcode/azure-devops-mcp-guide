@@ -33,7 +33,7 @@ Show me the draft first. After I say yes, commit it to main, create the pipeline
 
 **My result:** green. This is a small check. It finds only syntax errors in one file.
 
-<!-- ![The green CI run](../images/06-ci-green.png) -->
+![The green CI run](../images/06-ci-green.png)
 
 ## Part 2: Publish the shop (CD)
 
@@ -55,9 +55,11 @@ Show me the draft first. After I say yes, commit it and run the pipeline.
 **My result:** green, and the live page showed the shop. Copilot also read the log of a failed run through the MCP server
 and corrected the file. The shop is a demo with made-up data.
 
-<!-- ![The page before the first deploy](../images/07-deploy-before.png) -->
-<!-- ![The green deploy run](../images/08-deploy-green.png) -->
-<!-- ![The live shop](../images/09-live-shop.png) -->
+![The page before the first deploy](../images/07-deploy-before.png)
+
+![The green deploy run](../images/08-deploy-green.png)
+
+![The live shop](../images/09-live-shop.png)
 
 ## Part 3: Look for secrets
 
@@ -78,7 +80,7 @@ The command in the pipeline is `gitleaks dir --redact .`
 - **Deploy never runs from a test branch.** So this test proves that the scan fails, not that it stops a release from
   `main`.
 
-<!-- ![The green scan](../images/10-scan-green.png) -->
+![The green scan](../images/10-scan-green.png)
 <!-- ![The red scan](../images/11-scan-red.png) -->
 
 ## Part 4: Explain a failed run
@@ -93,6 +95,8 @@ Explain how to fix it. Do not change anything, and never repeat a secret.
 ```
 
 **My result:** Copilot found the failed run, the Scan stage, the step and the line "leaks found: 1", and suggested a fix.
+
+![Copilot explains the failed scan](../images/13-failed-run.png)
 
 **Check its answer against the log.** Copilot also named the file, but the log did not. It combined the log with the files
 in the repository.

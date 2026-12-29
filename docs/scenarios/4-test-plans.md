@@ -37,7 +37,7 @@ This example is made up.
 | **TC2** | Something wrong | Save the Wireless Mouse. Set its stock to 0. Open saved items | "Out of stock" shows | AC3 |
 | **TC3** | At the limit | Save the last Notebook. Select "Move to cart" | The cart shows 1 Notebook | AC2 |
 
-<!-- ![Three test cases under Tested By](../images/03-test-cases-links.png) -->
+![Copilot created three test cases and linked them to the story](../images/03-test-cases.png)
 
 ## Check before you trust it
 

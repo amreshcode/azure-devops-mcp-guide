@@ -38,7 +38,7 @@ As a shopper, I want to save an item for later, so that I can find it again with
 - **AC3:** Given the Wireless Mouse is saved and out of stock, when I open my saved items, then I see
   "Out of stock".
 
-<!-- ![The new story and the tool name](../images/02-work-item.png) -->
+![Copilot created the story and named the tool](../images/02-work-item.png)
 
 ## Check before you trust it
 
