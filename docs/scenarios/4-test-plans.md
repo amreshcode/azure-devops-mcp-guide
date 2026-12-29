@@ -8,7 +8,7 @@ Story 101 is ready. You want test cases that show how to check it.
 |---|---|
 | **Toolsets** | `testplan,wit` |
 | **Changes anything?** | Yes, it creates test cases |
-| **Tested?** | **Not tested with the remote server yet.** The same kind of request worked with the local server in my own demo project in December 2026. Test plans and test results are not tested. |
+| **Tested?** | **Yes, with the remote server on 29 December 2026.** I saw `testplan_test_case_write` in the chat. It created three test cases and linked them to the story. Test plans, suites and test results are not tested. |
 
 ## Ask this
 
@@ -36,6 +36,8 @@ This example is made up.
 | **TC1** | Normal use | Put the Phone Case in the cart. Select "Save for later" | It is in saved items, not in the cart | AC1 |
 | **TC2** | Something wrong | Save the Wireless Mouse. Set its stock to 0. Open saved items | "Out of stock" shows | AC3 |
 | **TC3** | At the limit | Save the last Notebook. Select "Move to cart" | The cart shows 1 Notebook | AC2 |
+
+<!-- ![Three test cases under Tested By](../images/03-test-cases-links.png) -->
 
 ## Check before you trust it
 

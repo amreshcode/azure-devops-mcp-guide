@@ -7,20 +7,19 @@ every request in the same chat.
 
 | | Area | Example | Toolsets | Changes anything? | Tested? |
 |---:|---|---|---|---|---|
-| 1 | Work items | [Write a user story](1-work-items.md) | `wit` | Yes | Local server only |
-| 2 | Repos and pull requests | [Check a pull request](2-pull-requests.md) | `repos,wit` | No | Local server only |
-| 3 | Pipelines | [Explain a failed build](3-pipelines.md) | `pipelines` | No | Not yet |
-| 4 | Test plans | [Write test cases](4-test-plans.md) | `testplan,wit` | Yes | Local server only |
-| 5 | Wiki | [Update a wiki page](5-wiki.md) | `wiki,wit` | Yes | Not yet |
+| 1 | Work items | [Write a user story](1-work-items.md) | `wit` | Yes | Yes |
+| 2 | Repos and pull requests | [Check a pull request](2-pull-requests.md) | `repos,wit` | No | Partly |
+| 3 | Pipelines | [Build, scan and deploy](3-pipelines.md) | `pipelines,repos` | Yes | Yes |
+| 4 | Test plans | [Write test cases](4-test-plans.md) | `testplan,wit` | Yes | Yes |
+| 5 | Wiki | [Update a wiki page](5-wiki.md) | `wiki,wit` | Yes | Partly |
 | 6 | Search | [Find something](6-search.md) | `repos,wit,wiki` | No | Not yet |
 | 7 | Sprints | [See the workload](7-sprints.md) | `work,wit` | No | Not yet |
 | 8 | Security alerts | [Sort the security alerts](8-security-alerts.md) | `advsec` | No | Design only |
 
 **What "tested" means here:**
 
-- **Local server only:** the same kind of request worked with Microsoft's local server in my own demo project. I
-  have not proven it with the remote server.
-- **On the remote server,** I have proven only the sign-in and the list of projects, on 29 December 2026.
+- **Yes:** it worked with the remote server on 29 December 2026, in my own demo project.
+- **Partly:** some of it worked with the remote server. The page says which part.
 - **Not yet:** written from Microsoft's list of tools. I have not run it.
 - **Design only:** it needs a paid product that I do not have.
 

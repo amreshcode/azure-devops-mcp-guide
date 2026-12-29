@@ -8,7 +8,7 @@ You have an idea for the shop. You want a clear story on the board, without fill
 |---|---|
 | **Toolsets** | `wit` |
 | **Changes anything?** | Yes, it creates a story |
-| **Tested?** | **Not proven with the remote server yet.** The same kind of request worked with the local server in my own demo project in December 2026. |
+| **Tested?** | **Yes, with the remote server on 29 December 2026.** I saw `wit_work_item_write` in the chat, and a new story. |
 
 ## Ask this
 
@@ -37,6 +37,8 @@ As a shopper, I want to save an item for later, so that I can find it again with
 - **AC2:** Given the Phone Case is saved, when I select "Move to cart", then my cart shows 1 Phone Case.
 - **AC3:** Given the Wireless Mouse is saved and out of stock, when I open my saved items, then I see
   "Out of stock".
+
+<!-- ![The new story and the tool name](../images/02-work-item.png) -->
 
 ## Check before you trust it
 

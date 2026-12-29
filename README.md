@@ -54,29 +54,34 @@ if something does not work.
 
 ## What it solves, and what is proven
 
-The "Proof" column is about the **remote** server. So far, only the connection is proven.
+The "Proof" column is about the **remote** server. I tested it on 29 December 2026 in my own demo project,
+and saw the name of the MCP tool in the chat each time.
 
 | Area | Problem | What the remote server does | Proof |
 |---|---|---|---|
-| **Connection** | Copilot cannot see your projects | Signs you in and lists your projects | **Tested on 29 December 2026** |
-| **Work items** | Writing stories and bugs in forms is slow | Creates, updates and links stories, bugs and tasks | **Untested.** Creating a story worked with the local server |
-| **Repos** | It is hard to see if a change does what the story asked for | Creates branches and pull requests, and reads the changes | **Untested.** Opening and checking a pull request worked with the local server. Creating a branch is not tested on either |
-| **Pipelines** (CI only) | A failed build has a long log | Starts a build of the shop and reads its log. Copilot explains the error | **Untested** |
-| **Test plans** | Stories have no test cases | Saves test cases and links them to the story | **Untested.** This worked with the local server |
-| **Wiki** | Release notes and guides get old | Reads, creates and updates wiki pages | **Untested** |
-| **Security** (basic practice) | An AI tool could change or show too much | Can be set to read-only, and cannot do more than your own rights allow | **Not proven.** You can [run five free tests](docs/safety.md#security-tests-you-can-run) |
+| **Connection** | Copilot cannot see your projects | Signs you in and lists your projects | **Tested** |
+| **Work items** | Writing stories and bugs in forms is slow | Creates, updates and links stories, bugs and tasks | **Tested:** created a story |
+| **Repos** | It is hard to see if a change does what the story asked for | Creates branches and pull requests, and reads the changes | **Tested:** a branch, a commit and a draft pull request linked to the story. Checking a pull request is tested only with the local server |
+| **Pipelines: build** (CI) | Code can break without anyone noticing | Creates a pipeline, runs it and reads the log | **Tested:** a small syntax check |
+| **Pipelines: deploy** (CD) | Publishing by hand is slow | Adds a deploy stage and runs it. The pipeline publishes the shop | **Tested:** the demo shop went live on a free web host |
+| **Pipelines: secret scan** | A token can end up in the code | Adds the scan and reads the result. Gitleaks, a free tool, does the scanning | **Tested:** green with clean code, red with a fake token |
+| **Failed runs** | A failed run has a long log | Reads the log. Copilot explains the error | **Tested** with the read-only server |
+| **Test plans** | Stories have no test cases | Saves test cases and links them to the story | **Tested:** three test cases linked to the story |
+| **Wiki** | Release notes and guides get old | Reads, creates and updates wiki pages | **Tested:** created a page. Updating is not tested |
+| **Security** (basic practice) | An AI tool could change or show too much | Can be set to read-only, and cannot do more than your own rights allow | **Read-only mode: tested.** Limits from your own rights: not tested. [See all three layers](docs/safety.md#three-layers-of-safety) |
+| **Search and sprints** | Information is spread over many pages | Searches code, work items and wiki, and reads sprints | **Not tested** |
 | **Security alerts** | It is hard to know which alert to fix first | Reads the alerts. It cannot fix them | **Design only.** It needs a paid product |
 
 - **Tested:** I ran it on the remote server and saw the result.
-- **Untested or not proven:** written from Microsoft's pages. I have no proof yet that it works on the remote server.
+- **Not tested:** written from Microsoft's pages. I have not proven it on the remote server.
 - **Design only:** I have not built it.
 - **Test Plans can cost money.** Test plans and suites need a paid license or a 30-day trial. If billing is set up,
   Microsoft starts to charge when the trial ends. [See the prices](docs/setup.md#what-is-free).
 
 **Not covered here:**
 
-- **Releasing the shop (CD).** Nothing in this guide is deployed, and there is no place set up to deploy to.
-- **Writing pipelines.** The server can add a pipeline, but this guide does not use or test that.
+- **Releases for real customers.** The shop is a small demo with made-up data.
+- **Team performance reports,** such as velocity or burndown charts. The server gives data about items, not charts.
 - **Failed logins, passwords and account lockout.** Microsoft's sign-in service handles these, not the MCP server.
 
 ## Eight scenarios
@@ -85,17 +90,17 @@ Each page has one request, one picture, the tools used, an example result and th
 
 | | Area | Example | Toolsets | Changes anything? | Tested? |
 |---:|---|---|---|---|---|
-| 1 | Work items | [Write a user story](docs/scenarios/1-work-items.md) | `wit` | Yes | Local server only |
-| 2 | Repos and pull requests | [Check a pull request](docs/scenarios/2-pull-requests.md) | `repos,wit` | No | Local server only |
-| 3 | Pipelines | [Explain a failed build](docs/scenarios/3-pipelines.md) | `pipelines` | No | Not yet |
-| 4 | Test plans | [Write test cases](docs/scenarios/4-test-plans.md) | `testplan,wit` | Yes | Local server only |
-| 5 | Wiki | [Update a wiki page](docs/scenarios/5-wiki.md) | `wiki,wit` | Yes | Not yet |
+| 1 | Work items | [Write a user story](docs/scenarios/1-work-items.md) | `wit` | Yes | Yes |
+| 2 | Repos and pull requests | [Check a pull request](docs/scenarios/2-pull-requests.md) | `repos,wit` | No | Partly |
+| 3 | Pipelines | [Build, scan and deploy](docs/scenarios/3-pipelines.md) | `pipelines,repos` | Yes | Yes |
+| 4 | Test plans | [Write test cases](docs/scenarios/4-test-plans.md) | `testplan,wit` | Yes | Yes |
+| 5 | Wiki | [Update a wiki page](docs/scenarios/5-wiki.md) | `wiki,wit` | Yes | Partly |
 | 6 | Search | [Find something](docs/scenarios/6-search.md) | `repos,wit,wiki` | No | Not yet |
 | 7 | Sprints | [See the workload](docs/scenarios/7-sprints.md) | `work,wit` | No | Not yet |
 | 8 | Security alerts | [Sort the security alerts](docs/scenarios/8-security-alerts.md) | `advsec` | No | Design only |
 
-**Local server only** means that the same kind of request worked with Microsoft's local server in my own demo
-project, but I have not proven it with the remote server. [More about the labels](docs/scenarios/README.md).
+**Partly** means that I tested some of it with the remote server. Each page says which part.
+[More about the labels](docs/scenarios/README.md).
 
 **Want to see how I set up that demo project?** Read [how I built this locally](docs/local-build.md): the folders, the
 settings, each step from story to merge, and what went wrong.
@@ -104,7 +109,7 @@ settings, each step from story to merge, and what went wrong.
 
 ![A change must pass three gates: the read-only setting, your yes in VS Code, and your rights in Azure DevOps.](docs/images/safety.svg)
 
-- **Start in read-only mode,** but do not trust it alone. It covers only this server's tools.
+- **Start in read-only mode,** and allow changes only when you need them. It covers only this server's tools.
 - **Ask for a draft first,** and read it before you say yes.
 - **Let a person approve and merge code.** Copilot can be wrong and still sound sure.
 - **Never put passwords or tokens** in your repository or in a prompt.
@@ -138,8 +143,7 @@ azure-devops-mcp-guide/
 ## Good to know
 
 - This is a personal project. It is not made or approved by Microsoft.
-- **On the remote server, I have proven only the sign-in and the list of projects.** The rest follows Microsoft's
-  pages.
+- **Tested once does not mean always.** Copilot can answer differently next time, so check the result in Azure DevOps.
 - The shop, the names and the numbers in the examples are made up.
 - I do not claim any time saved, because I have not measured it.
 

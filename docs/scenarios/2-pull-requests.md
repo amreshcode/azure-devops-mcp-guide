@@ -8,7 +8,7 @@ A developer finished a change. Before a person approves it, you want to know if 
 |---|---|
 | **Toolsets** | `repos,wit` |
 | **Changes anything?** | No, it only reads |
-| **Tested?** | **Not tested with the remote server yet.** The same kind of request worked with the local server in my own demo project in December 2026. |
+| **Tested?** | **Partly.** Creating a pull request worked with the remote server on 29 December 2026. Checking one is tested only with the local server |
 
 ## Ask this
 
@@ -47,6 +47,24 @@ This example is made up.
 - It works with code in **Azure Repos**. For code on GitHub, you need GitHub's own MCP server.
 - Free for the first 5 users with Basic access.
 - **Be careful in write mode.** The tool `repo_pull_request_write` can vote and can turn on auto-complete, which merges the code when all rules are met.
+
+## Create one first
+
+This worked with the remote server. It changes things, so use [`remote.json`](../../configs/remote.json):
+
+```text
+Use only the Azure DevOps MCP tools. In the online-shop project, create a branch for story 101 and add one line
+to README.md. Then open a draft pull request and link it to the story.
+Show me the plan first, and wait for my yes.
+```
+
+| Step | What | Tool |
+|---|---|---|
+| 1 | Creates the branch | `repo_create_branch` |
+| 2 | Saves the change | `repo_file_write` |
+| 3 | Opens the draft pull request and links the story | `repo_pull_request_write` |
+
+<!-- ![The draft pull request](../images/04-pr.png) -->
 
 ## Also try
 

@@ -6,7 +6,7 @@ that is possible today.
 | Phase | Goal | Today | What is missing |
 |---|---|---|---|
 | **1. Work items** | Write stories, test cases and pull requests from plain English | ✅ Possible | A person must still check each draft |
-| **2. Pipelines** | Start builds and explain failures | 🟡 Partly | The server can start a run, read its logs and add a pipeline. This guide covers only builds. The server has no tool to undo a bad release |
+| **2. Pipelines** | Build, scan and publish, and explain failures | ✅ Possible | [Tested with a small demo shop](scenarios/3-pipelines.md). The server has no tool to undo a bad release |
 | **3. Automatic tests** | Turn a story into a browser test with Playwright | 🔵 Idea | Copilot can write the test code, but nothing here connects it to the story yet |
 | **4. Sprint insight** | Find blocked work and prepare the retro | 🟡 Partly | The server gives the sprint data. Copilot has to work out the meaning, and it can be wrong |
 | **5. Many servers** | Connect Azure DevOps with GitHub, Jira or Slack | 🔵 Idea | MCP allows it, but each server adds sign-ins and risk |
@@ -17,8 +17,10 @@ that is possible today.
 ## Next steps for this project
 
 - [x] Connect to the remote server and list the projects (29 December 2026)
-- [ ] Run the five security tests
-- [ ] Create a story and linked test cases with the MCP tools
+- [x] Create a story, linked test cases, a pull request and a wiki page with the MCP tools (29 December 2026)
+- [x] Build, scan and publish the demo shop (29 December 2026)
+- [x] Test read-only mode (29 December 2026)
+- [ ] Run security tests 2 to 5
 - [ ] Add screenshots
 - [ ] Measure the time for one story with and without Copilot, and publish the method
 - [ ] Run the scenarios marked "Not yet", and write down what really happened

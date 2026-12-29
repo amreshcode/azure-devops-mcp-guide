@@ -161,7 +161,7 @@ Most of the setup time went on small settings, not on the AI.
 | Test results saved in Azure DevOps | ❌ No. I checked by hand in the browser |
 | A Mac, or an access token | ❌ No |
 | The remote server | Not part of this page. See the [setup guide](setup.md) |
-| Pipelines and putting the shop online | ❌ No |
+| Pipelines and putting the shop online | Not with the local server. [Done later with the remote server](scenarios/3-pipelines.md) |
 
 I played all the roles myself, so nobody else reviewed the code.
 

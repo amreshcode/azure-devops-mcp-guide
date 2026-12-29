@@ -8,7 +8,7 @@ The sprint is over. You want a short release note that everyone can read.
 |---|---|
 | **Toolsets** | `wiki,wit` |
 | **Changes anything?** | Yes, it creates or changes a page |
-| **Tested?** | **Not tested yet.** The tools and limits come from Microsoft's pages. |
+| **Tested?** | **Partly.** On 29 December 2026, the remote server created a page that explains a story, with `wiki_upsert_page`. Changing a page, and this release note, are not tested. |
 
 ## Ask this
 
@@ -35,6 +35,8 @@ This example is made up.
 >
 > - Shoppers can save an item for later.
 > - The cart shows which items are out of stock.
+
+<!-- ![The new wiki page](../images/05-wiki.png) -->
 
 ## Check before you trust it
 

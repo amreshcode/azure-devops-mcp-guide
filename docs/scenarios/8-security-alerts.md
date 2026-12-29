@@ -8,7 +8,10 @@ A security scan found problems in the shop's code. You want to know where to sta
 |---|---|
 | **Toolsets** | `advsec` |
 | **Changes anything?** | No, these tools can only read |
-| **Tested?** | **Design only.** I have not built or tested this, because it needs a paid product. |
+| **Tested?** | **Design only.** I have not built or tested this, because it needs a paid product. In my project, `advsec_alerts` answered that it is not enabled. |
+
+**Want a free option that I tested?** See the [secret scan in the pipeline](3-pipelines.md#part-3-look-for-secrets). It uses Gitleaks,
+and finds passwords and tokens in the code.
 
 ## Ask this
 

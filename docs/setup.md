@@ -5,8 +5,8 @@ settings file to a folder and sign in.
 
 ![Six steps: account, sign-in check, settings file, sign in, first question, and then allow changes.](images/setup-steps.svg)
 
-> **Tested on 29 December 2026:** the sign-in and the first question worked with the remote server. The rest follows
-> Microsoft's pages.
+> **Tested on 29 December 2026:** the sign-in and the first question worked with the remote server. So did
+> read-only mode and [most of the scenarios](scenarios/README.md).
 
 ## What you need
 
@@ -65,7 +65,7 @@ A subscription can cost money. Look at [what is free](#what-is-free) before you 
 |---|---|
 | `"type": "http"` | The server is on the internet, not on your computer |
 | `"url"` | Microsoft's server, plus the name of your account |
-| `"X-MCP-Readonly": "true"` | Microsoft says that this server can then only read |
+| `"X-MCP-Readonly": "true"` | This server can then only read. [I tested this](safety.md#three-layers-of-safety) |
 
 **I tested with a different file.** I used `.vscode/mcp.json`, where the first word is `servers` and not `mcpServers`. The
 lines inside are the same. I have not tested `.mcp.json` with the remote server. VS Code stops reading the older file in
@@ -93,6 +93,8 @@ List my Azure DevOps projects.
 ```
 
 If you see your projects, it works. Then try a [scenario](scenarios/README.md) that only reads.
+
+<!-- ![The server is running, and Copilot lists the project](images/01-connect.png) -->
 
 ## Step 6: Allow changes, when you are ready
 
@@ -154,6 +156,29 @@ Prices are in US dollars and can change. See [Microsoft's price page](https://az
 
 **Watch the end of the Test Plans trial.** If billing is set up, Microsoft starts to charge for each user who
 still has the "Basic + Test Plans" access level.
+
+## Real limits
+
+**A few things are done once by hand:**
+
+- The wiki, the environment and the secret variable, on the Azure DevOps website.
+- The free Static Web App, in the Azure portal or with the Azure CLI.
+
+**Pipelines:**
+
+- **A new pipeline needs its file on `main` first.**
+- **The Static Web App task sees only the pipeline's working folder.** Copy downloaded files into that folder first.
+- **Publish every file the page loads.** The shop also needs `data.js`, because `index.html` loads it.
+- **A green scan is not proof by itself.** Test it with a fake secret.
+- **Use a fixed version of the scanner,** and download a ready-made release. Building it from source on each run is slower
+  and can fail on a network error.
+
+**Copilot and VS Code:**
+
+- **The chat hides text that looks like a secret.** Type a fake test token by hand on the website.
+- **VS Code can restart a stopped server** when a chat needs it. Disable it if you want it to stay off.
+- **Copilot can be wrong,** also when it counts or explains. Check the result in Azure DevOps.
+- **Typing in a shared browser tab is not MCP.** That is browser automation.
 
 ## Troubleshooting
 

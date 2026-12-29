@@ -46,6 +46,8 @@ This example is made up.
 - The answer is only as good as your data. The team must fill in capacity and remaining work.
 - Free for the first 5 users with Basic access.
 
+- The server gives data about items. It does not give velocity or burndown charts.
+
 ## Also try
 
 - `Summarize the current sprint: done, in progress and not started.`

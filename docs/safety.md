@@ -4,6 +4,31 @@ Copilot can create and change things for you. These three gates can stop a chang
 
 ![A change must pass three gates: the read-only setting, your yes in VS Code, and your rights in Azure DevOps. If one gate stops it, nothing changes.](images/safety.svg)
 
+## Three layers of safety
+
+| | Layer | What it does | Tested? |
+|---:|---|---|---|
+| 1 | **Read-only mode** | The server offers only actions that read | **Yes,** for creating a story, 29 December 2026 |
+| 2 | **Your yes in VS Code** | VS Code asks before it runs a tool, if you choose manual permissions | **Seen** in my tests. I have not tested saying no |
+| 3 | **Your rights in Azure DevOps** | The server can only do what you may do | **Not tested.** Microsoft describes it |
+
+**How I tested read-only mode:** only the read-only server was on. I asked for a new story, and the server answered:
+
+```text
+Unknown action 'create' for wit_work_item. Valid actions: get, get_batch, list_comments, my, ...
+```
+
+Its pipeline tool also offered only actions that read runs, not one that starts a run.
+
+<!-- ![The read-only server has no action to create a story](images/12-readonly-refusal.png) -->
+
+**Read-only mode is your own choice.** Each person sets it in their own settings file, and can remove it. I found no setting
+on [Microsoft's page](https://learn.microsoft.com/en-us/azure/devops/mcp-server/remote-mcp-server?view=azure-devops) that
+turns it on for everyone. To limit a whole team, use permissions in Azure DevOps.
+
+**It covers only the Azure DevOps MCP tools.** Copilot can still change files on your computer, run commands, or use a browser
+tab that you share with it.
+
 ## Five simple rules
 
 1. **Start in read-only mode.** Allow changes only when you need them.
@@ -40,20 +65,17 @@ short life and one Azure DevOps account only.
 |---|---|
 | Your rights in Azure DevOps | **Strong.** Through this server, Copilot cannot do more than you can |
 | A rule that protects the `main` branch | **Strong.** Code gets in only through a pull request |
-| The remote server's read-only setting | **Not proven here.** Microsoft says it blocks changes through this server. It does not limit Copilot's other tools |
+| The remote server's read-only setting | **Strong for this server,** and tested. It does not limit Copilot's other tools |
 | VS Code asks before it runs a tool | **Good,** if you read the question and allow one step at a time |
 | Loading fewer groups of tools | **Weak.** It helps Copilot focus. It is not a lock |
 | Asking Copilot to "show me a draft first" | **Weak.** It is a request, and Copilot can miss it |
 
-**Read-only mode covers only the MCP server's tools.** If Copilot can also use a browser tab, it can make changes there with
-your sign-in. Turn off browser sharing when you want Copilot to only read. Your rights in Azure DevOps are the real lock.
-
 ## Security tests you can run
 
-These five tests are free, but test 4 needs a second sign-in. **None of them is proven on the remote
-server yet.** The table shows what should happen. Use a demo project.
+These five tests are free, but test 4 needs a second sign-in. **I have run test 1, and it passed.** I have
+not run the others. The table shows what should happen. Use a demo project.
 
-Before you start, turn off any other Azure DevOps server in VS Code, and stop sharing any browser tab with Copilot. Either
+Before you start, disable any other Azure DevOps server in VS Code, or remove it from the settings file. Also stop sharing any browser tab with Copilot. Either
 one could make the change instead.
 
 | | What you check | What to do | Expected result |
@@ -71,7 +93,8 @@ one could make the change instead.
   versions.
 
 **Security alerts are not in this list.** They need a paid product, so that part is
-[design only](scenarios/8-security-alerts.md).
+[design only](scenarios/8-security-alerts.md). A free [secret scan](scenarios/3-pipelines.md#part-3-look-for-secrets) is
+tested. Gitleaks does that work, not the MCP server.
 
 ### What these tests do not cover
 
